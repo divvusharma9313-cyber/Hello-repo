@@ -49,7 +49,6 @@
 - Full Stack Development  
 - Problem Solving Skills  
 
----
 
 ## 📫 Connect With Me
 
